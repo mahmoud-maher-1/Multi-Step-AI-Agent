@@ -86,7 +86,7 @@ with gr.Blocks(
                     "Search for latest AI news",
                     "What documents are in the knowledge base?",
                 ],
-                chatbot=gr.Chatbot(height=500, type="messages"),
+                chatbot=gr.Chatbot(height=500),
             )
 
         with gr.Column(scale=1):

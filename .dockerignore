@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+.env
+.git
+.gitignore
+.venv
+venv
+data/chromadb
+data/uploads
+*.egg-info
+.mypy_cache
+.pytest_cache
+.ruff_cache
+generated_report.pdf
+research_paper.pdf

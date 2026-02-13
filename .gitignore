@@ -1,0 +1,43 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === Environment ===
+.env
+.venv/
+venv/
+env/
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# === Generated files ===
+generated_report.pdf
+*.pdf
+!research_paper.pdf
+
+# === Data (local only) ===
+data/
+_archive/
+
+# === Test files ===
+research_paper.pdf
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Cache ===
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/

@@ -1,0 +1,36 @@
+# Core
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-ollama>=0.3.0
+langchain-openai>=0.3.0
+langchain-groq>=0.2.0
+langchain-huggingface>=0.1.0
+langchain-text-splitters>=0.3.0
+pydantic-settings>=2.0.0
+
+# Tools
+pypdf>=4.0.0
+pandas>=2.0.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# Knowledge Base (RAG)
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# Report generation & email
+fpdf2>=2.8.0
+
+# Web server
+fastapi>=0.110.0
+uvicorn>=0.27.0
+python-multipart>=0.0.9
+
+# Gradio UI
+gradio>=5.0.0
+
+# CLI
+rich>=13.0.0
+
+# Environment
+python-dotenv>=1.0.0

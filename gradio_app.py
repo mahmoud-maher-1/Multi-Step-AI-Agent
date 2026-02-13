@@ -19,7 +19,7 @@ print("Agent ready!")
 
 # ── Chat handler ────────────────────────────────────────────────
 
-def respond(message: str, history: list[dict]) -> str:
+def respond(message: str, history: list) -> str:
     """Handle a chat message and return the agent's response."""
     if not message.strip():
         return ""
@@ -80,7 +80,6 @@ with gr.Blocks(
         with gr.Column(scale=4):
             chatbot = gr.ChatInterface(
                 fn=respond,
-                type="messages",
                 examples=[
                     "What can you do?",
                     "Search for latest AI news",
